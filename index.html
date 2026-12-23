@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New Year · A little something waiting for you</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,400&family=Great+Vibes&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="lock" class="screen">
+  <h2 class="yr" id="yr1">2027</h2>
+  <div class="cd script">Countdown</div>
+  <div class="sub">NEW YEAR</div>
+  <div class="nums">
+    <div><b id="d">00</b><span>Days</span></div><i>:</i>
+    <div><b id="h">00</b><span>Hours</span></div><i>:</i>
+    <div><b id="m">00</b><span>Minutes</span></div><i>:</i>
+    <div><b id="s">00</b><span>Seconds</span></div>
+  </div>
+  <p class="back">Come back on the night of December 31, at 12.</p>
+</div>
+
+<div id="open">
+  <div id="hero" class="screen">
+    <h1 class="script">Happy<br>New Year</h1>
+    <button class="go" id="go"><span>READY?</span><svg viewBox="0 0 24 24" fill="none" stroke="#f6ecdd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5 12l7 7 7-7"/></svg></button>
+  </div>
+
+  <div class="screen reveal">
+    <div class="letter ar" id="lcard">
+      <svg class="bow" viewBox="0 0 120 120"><path d="M0 0h70L0 70z" fill="#7a1230"/><path d="M8 8h46L8 54z" fill="#a3173f" opacity=".7"/><path d="M62 4c22 0 36 16 30 30-14-2-28-12-30-30zM4 62c0 22 16 36 30 30-2-14-12-28-30-30z" fill="#5c0c22"/></svg>
+      <p id="letter">بمناسبة آخر يوم في السنة، حابب أقولك إن سنة كمان عدت وإنتِ معايا، وسنة جديدة داخلة وأنا لسه عندي نفس الأمنية اللي بدعي ربنا بيها كل يوم: إنك تفضلي في حياتي، وإننا نكمل عمرنا كله سوا.</p><p>عارفة، يمكن الكلام اتقال قبل كده كتير، ويمكن كل سنة بقولك إني بحبك، بس الحقيقة إن مهما قلتلك ومهما حاولت أوصفلك اللي جوايا، عمري ما هعرف أوصل حتى جزء من اللي أنا حاسه ناحيتك. إنتِ مش مجرد حد بحبه، إنتِ بقيتي جزء من كل حاجة في حياتي. بقيتي الشخص اللي بحب أحكيله كل تفصيلة، واللي بفرح بوجوده في يومي، واللي مهما الدنيا حصل فيها بتبقى أمنيتي إنه يفضل جنبي. من الآخر، إنتِ بقيتي حياتي.</p><p>أنا مش عايز منك غير إننا نفضل لبعض، نكبر سوا ونشوف أحلامنا وهي بتتحقق، ونعيش كل الحاجات اللي اتكلمنا عنها واتمنيناها. نفسي بعد سنين طويلة نبص ورا ونفتكر كل اللي عدينا بيه، ونحمد ربنا إننا صبرنا وكملنا واختارنا بعض في كل مرة.</p><p>ونفسي السنة الجديدة تكون بداية لحاجات حلوة كتير لينا، وإن ربنا يقربنا من بعض بالحلال، ويكتب لنا الخير، ويرزقنا راحة البال والرضا، ويجمعنا في بيت واحد، ونعيش الحياة اللي بنحلم بيها.</p><p>عايزك تعرفي إن وجودك في حياتي من أجمل الحاجات اللي ربنا رزقني بيها، وإن مهما عدى وقت ومهما اتغيرت أيامنا، هيفضل ليكي مكان جوايا محدش يقدر ياخده. أنا لسه عايزك في كل سنيني الجاية، ولسه نفسي تكوني معايا في كل خطوة وكل مناسبة وكل تفصيلة حلوة في عمري.</p><p>كل سنة وإنتِ حبيبتي وبنتي وصاحبتي وونس أيامي، وكل سنة وإحنا أقرب لبعض. وربنا ما يحرمنيش منك ولا من ضحكتك ولا من وجودك في حياتي.</p><p>بحبك، والسنة دي كمان وكل سنة جاية هفضل أتمنى إنك تكوني نصيبي وحلالي وأم داليدا، وأعيش معاكي العمر اللي نفسي فيه. كل سنة وإنتِ معايا يا روح قلبي، كل سنة وإحنا عايزين بعض ومتمسكين ببعض، وكل سنة وإنتِ ليا وأنا ليكي. ويا رب مفيش سنة تعدي إلا وإحنا أقرب لبعض من السنة اللي قبلها.</p><p>بحبك يا كل سنيني الجاية ♥️♥️🫂</p>
+      <div class="sig">♥</div>
+    </div>
+  </div>
+
+  <div class="screen reveal">
+    <div class="lbl">MY FAVORITE SONG</div>
+    <div class="song"><div class="disc">♪</div><div><b id="sn" dir="auto">كل سنة</b><span id="sa" dir="auto">رامي صبري</span></div></div>
+  </div>
+
+  <div class="screen reveal">
+    <div class="lbl">TOGETHER SINCE 10 · 10 · 2025</div>
+    <h2 class="script" style="font-size:clamp(40px,12vw,54px);margin:0;font-weight:400">Our time together</h2>
+    <div class="tg"><div><b id="t0">0</b><span>Years</span></div><div><b id="t1">0</b><span>Months</span></div><div><b id="t2">0</b><span>Weeks</span></div><div><b id="t3">0</b><span>Days</span></div><div><b id="t4">0</b><span>Hours</span></div><div><b id="t5">0</b><span>Minutes</span></div><div><b id="t6">0</b><span>Seconds</span></div></div>
+  </div>
+
+  <div class="screen mem">
+    <h2 class="script reveal">Memories of the Year</h2>
+    <div class="rail reveal" id="rail"></div>
+    <div class="hint reveal">SWIPE →</div>
+  </div>
+
+  <div id="end" class="screen reveal">
+    <p class="m script" style="font-size:30px">Made with love for you</p>
+    <h3 id="wel">Welcome 2027</h3>
+    <p class="s">I hope it&rsquo;s a happy year for you</p>
+    <button id="again">MORE FIREWORKS</button>
+    <p class="tiny">في حاجة أخيرة… دوسي على القلب</p>
+    <button class="heart" id="heart" aria-label="surprise">♥</button>
+    <p class="secret" id="secret"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
